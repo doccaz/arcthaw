@@ -5,8 +5,8 @@ A native Linux 64-bit, multi-threaded extractor for a family of large FreeArc-ba
 arc-01 … arc-06, in the order of their file names; the program itself does not depend on any file name.
 
 `arcthaw` reads the archives natively, runs every codec stage as a separate process, streams the data between them through
-pipes, and verifies every extracted file's CRC. Most codec stages are now **native Linux code, written spec-first**; a few
-closed codecs still run their original Windows executables under a sandboxed Wine. See `docs/plan-native-codecs.md`.
+pipes, and verifies every extracted file's CRC. Every codec stage but one is **native Linux code, written spec-first**; the
+remaining one (razor) still runs its original Windows executable under a sandboxed Wine. See `docs/plan-native-codecs.md`.
 
 No game data, installer binaries or Windows codecs are stored in this repository.
 
