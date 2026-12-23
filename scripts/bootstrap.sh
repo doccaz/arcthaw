@@ -55,10 +55,10 @@ step_prefix() {   # the private Wine prefix that arcthaw copies per job (needed 
 }
 step_codecs() {  # tools archive (rzs+delta+dispack070) -> rpf/ttpf/awc/xtool; rz runs under Wine, delta and dispack070 are native
   [ -f "$ARCTHAW_CODECS/rpf.exe" ] && return
-  [ -x "$ARCTHAW_ROOT/build/arcthaw" ] || { cmake -S "$ARCTHAW_ROOT" -B "$ARCTHAW_ROOT/build" -G Ninja >/dev/null && cmake --build "$ARCTHAW_ROOT/build" --target arcthaw; }
+  [ -x "$ARCTHAW_EXE" ] || { cmake -S "$ARCTHAW_ROOT" -B "$ARCTHAW_ROOT/build" -G Ninja >/dev/null && cmake --build "$ARCTHAW_ROOT/build" --target arcthaw; }
   mkdir -p "$ARCTHAW_CODECS"
   local tools_arc; tools_arc=$(arc_tools) || exit 1
-  ARCTHAW_ROOT="$ARCTHAW_ROOT" ARCTHAW_WORK="$ARCTHAW_WORK" "$ARCTHAW_ROOT/build/arcthaw" decode "$tools_arc" "$ARCTHAW_CODECS" 2>&1 | tail -3
+  ARCTHAW_ROOT="$ARCTHAW_ROOT" ARCTHAW_WORK="$ARCTHAW_WORK" "$ARCTHAW_EXE" decode "$tools_arc" "$ARCTHAW_CODECS" 2>&1 | tail -3
 }
 steps="inno prefix codecs"; [ -n "${BOOTSTRAP_FALLBACKS:-}" ] && steps="unarc inno winpy prefix codecs"
 for s in $steps; do echo "== $s"; step_$s; done

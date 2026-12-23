@@ -42,6 +42,17 @@ The video stage of arc-04 reads ahead and restores many streams at once; its mem
 (between 1 and 16 GiB), which is what makes it fast: with 16 GiB it decodes arc-04 in about 30 s using up to about 10 GB,
 with 2 GiB it takes about two minutes using under 4 GB.
 
+## Install from a release
+
+Unpack the tarball (a single statically linked x86-64 binary plus the setup scripts) and run it from that directory:
+
+    sha256sum -c arcthaw-<version>-linux-x86_64.tar.gz.sha256
+    tar xzf arcthaw-<version>-linux-x86_64.tar.gz && cd arcthaw-<version>-linux-x86_64
+    ./arcthaw --version
+
+For archives that use razor, first run `ARCTHAW_SRC=<directory> scripts/bootstrap.sh` (needs flatpak Wine and `innoextract`).
+To build the tarball yourself, see `scripts/package.sh`.
+
 ## Build
 
     cmake -S . -B build -G Ninja && cmake --build build

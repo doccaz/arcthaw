@@ -12,7 +12,10 @@ This project is licensed under GPL-3.0 (see `LICENSE`). It contains, links again
 
 Apache-2.0 and 3-clause BSD code can be combined into a GPL-3.0 work; the combined work is distributed under GPL-3.0.
 
-## Linked from the system (not redistributed here)
+## Linked libraries
+
+Not part of this repository. A source build links the system's copies; the release binary links them statically, together with
+glibc (LGPL-2.1) and libstdc++ (GPL-3.0 with the GCC runtime library exception). The release tarball carries their licence texts.
 
 | Component | Licence | Used by |
 |---|---|---|
