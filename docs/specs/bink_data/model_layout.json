@@ -1,0 +1,88 @@
+{
+ "_note": "Byte offsets into the flat probability table (cell index = offset / 2; every offset used is even). Formulas for the index of each decision are in spec section 7.",
+ "table_bytes": "0x5449260",
+ "table_cells": "0x2a24930",
+ "block_type": {
+  "base": "0x0"
+ },
+ "frame_flags": {
+  "base": "0x2000"
+ },
+ "slice_offset_number_coder": {
+  "base": "0x2080",
+  "note": "69-cell number coder (spec 4.3) embedded in the flat table"
+ },
+ "row_flag_array": {
+  "first_decision": "0x2c5c",
+  "data_base": "0x2c5e"
+ },
+ "col_flag_array": {
+  "first_decision": "0x305e",
+  "data_base": "0x3060"
+ },
+ "quantiser_delta": {
+  "intra_base": "0x0",
+  "inter_base": "0x29000",
+  "zero": "0x3460",
+  "sign": "0x7460",
+  "class_tree": "0x8460",
+  "mantissa": "0xc460"
+ },
+ "plane_group_sets": {
+  "intra_luma": "0xe36260",
+  "intra_chroma": "0x1bf6c60",
+  "intra_alpha": "0x75860",
+  "inter_luma": "0x3798060",
+  "inter_chroma": "0x4558a60",
+  "inter_alpha": "0x29d7660"
+ },
+ "plane_group_sub_offsets": {
+  "count_flag": "0x0",
+  "count_class": "0x20000",
+  "count_mantissa": "0x30000",
+  "dc_zero": "0x30600",
+  "dc_sign": "0x70600",
+  "dc_class": "0xf0600",
+  "dc_mantissa": "0x100600",
+  "ac_zero": "0x110600",
+  "ac_sign": "0x190600",
+  "ac_class": "0x590600",
+  "ac_mantissa": "0xd90600"
+ },
+ "plane_group_prelude": {
+  "luma_like_D1": {
+   "intra_luma": "0xe16060",
+   "intra_alpha": "0x55660",
+   "inter_luma": "0x3777e60",
+   "inter_alpha": "0x29b7460"
+  },
+  "luma_like_D2": {
+   "intra_luma": "0xe15e60",
+   "intra_alpha": "0x55460",
+   "inter_luma": "0x3777c60",
+   "inter_alpha": "0x29b7260"
+  },
+  "chroma_b1_base": {
+   "intra_chroma": "0x1bd6c60",
+   "inter_chroma": "0x4538a60"
+  },
+  "chroma_f_cell": {
+   "intra_chroma": "0x1bd6860",
+   "inter_chroma": "0x4538660"
+  }
+ },
+ "inter_chroma_present_flag": {
+  "base": "0x2997260"
+ },
+ "motion": {
+  "split_flag_base": "0x52f9060",
+  "x_base": "0x5309060",
+  "y_base": "0x53a9160",
+  "component_sub_offsets": {
+   "zero": "0x0",
+   "sign": "0x40000",
+   "class_tree": "0x40100",
+   "mantissa": "0x80100"
+  }
+ }
+}

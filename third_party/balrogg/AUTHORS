@@ -1,0 +1,13 @@
+Lead development
+Kamila Szewczyk <k@iczelia.net>
+
+Acknowledgements
+- Xiph.Org Foundation, Skype Limited and the Opus contributors for libopus.
+  The Opus parser in src/opus/parse uses the 3-clause BSD license in
+  src/opus/parse/COPYING.
+
+License
+GNU General Public License version 3.
+
+The bundled yarg command-line parser is by Kamila Szewczyk and uses the
+Zero-Clause BSD license.

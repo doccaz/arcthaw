@@ -1,0 +1,779 @@
+{
+ "_note": "Manifest of the NAME.in/NAME.out vectors in work/vec-magic2/cases. ops_present lists the ops of the commands (the end marker 0x3F is present in every control block even where not listed). typed_words_by_type counts the typed words decoded in that segment.",
+ "cases": {
+  "arc01-s016": {
+   "in_bytes": 54500407,
+   "out_bytes": 536870912,
+   "out_sha256": "6da60fc4c44d41a5db7c6cb69652b023e8ea76e65827e367a5eb67f3a79db505",
+   "ops_present": [
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "14": 265,
+    "15": 250,
+    "63": 1
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s017": {
+   "in_bytes": 63072689,
+   "out_bytes": 536870912,
+   "out_sha256": "61c84b3e664be7e3795d4a5ab2bdc03b63c7931eb146a03c06c043001747ef60",
+   "ops_present": [
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "14": 277,
+    "15": 229,
+    "63": 4
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s018": {
+   "in_bytes": 64485548,
+   "out_bytes": 536870912,
+   "out_sha256": "fe6d8d4b281140284c94f307410731e4415c742f068ba1132d5e92ff351a72a3",
+   "ops_present": [
+    7,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "7": 2,
+    "14": 294,
+    "15": 223,
+    "63": 1
+   },
+   "typed_words_by_type": {
+    "0": 3,
+    "2": 50
+   }
+  },
+  "arc01-s019": {
+   "in_bytes": 64774354,
+   "out_bytes": 536870912,
+   "out_sha256": "e051fe6c4f32d139bd0b448876b5755c2b2c4c949db5378bc1eb9188e9db9228",
+   "ops_present": [
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "14": 293,
+    "15": 214,
+    "63": 1
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s021": {
+   "in_bytes": 61331373,
+   "out_bytes": 536870912,
+   "out_sha256": "fe09040b8438ec40e4d2d28497cd5fc4f3e3f776e030c0ecbbe99e3b7847de3b",
+   "ops_present": [
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "13": 2,
+    "14": 281,
+    "15": 253,
+    "63": 3
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s022": {
+   "in_bytes": 55533734,
+   "out_bytes": 536870912,
+   "out_sha256": "46339458768e96c66065e2b351af199c1a9586d3f61b35101600105dcec91f0f",
+   "ops_present": [
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "14": 274,
+    "15": 272,
+    "63": 3
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s023": {
+   "in_bytes": 61013690,
+   "out_bytes": 536870912,
+   "out_sha256": "8bfa89a4b5479c79a10edf4ebc27c81d951fb00229606a25d357c3b6997c022c",
+   "ops_present": [
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "12": 1,
+    "13": 4,
+    "14": 285,
+    "15": 259,
+    "63": 8
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s026": {
+   "in_bytes": 58741833,
+   "out_bytes": 536870912,
+   "out_sha256": "a002e6fb28c35830cfc8935028b12f8e26a68eff81b11ed4e0b59a4965c1e9b0",
+   "ops_present": [
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "12": 1,
+    "13": 1,
+    "14": 284,
+    "15": 255,
+    "63": 5
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s027": {
+   "in_bytes": 59316589,
+   "out_bytes": 536870912,
+   "out_sha256": "c4031124747b09d667eebedbb257d3555284133bc4cba5e36838e7029b30e034",
+   "ops_present": [
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "13": 2,
+    "14": 278,
+    "15": 252,
+    "63": 4
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s029": {
+   "in_bytes": 58723947,
+   "out_bytes": 536870912,
+   "out_sha256": "00611253721bafd6b3be54d5d6d92b73a006bd75f5893393a325c43dd550b06a",
+   "ops_present": [
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "13": 16,
+    "14": 281,
+    "15": 259,
+    "63": 8
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s030": {
+   "in_bytes": 56775509,
+   "out_bytes": 536870912,
+   "out_sha256": "e404349c8fbd36a531fc482ef23c15983314f7095295eda66dbef750f8171e7d",
+   "ops_present": [
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "13": 30,
+    "14": 273,
+    "15": 256,
+    "63": 3
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s031": {
+   "in_bytes": 59379928,
+   "out_bytes": 536870912,
+   "out_sha256": "348dcd34bab260d311247adb2420649d30960ab60768ac0c02bfc2d98ec8f7d2",
+   "ops_present": [
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "14": 290,
+    "15": 273,
+    "63": 3
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s032": {
+   "in_bytes": 56264608,
+   "out_bytes": 536870912,
+   "out_sha256": "3f127b5d14c6e73e86d3f6602cae500fce01c4ef1b4ee5fbd504ad8f596c690e",
+   "ops_present": [
+    14,
+    15
+   ],
+   "command_counts_by_op": {
+    "14": 272,
+    "15": 287
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s035": {
+   "in_bytes": 56177660,
+   "out_bytes": 536870912,
+   "out_sha256": "142200a160f07c22b9946d7b2ed055e2dd3ea6e1a9032d2115d3e7a15a44466e",
+   "ops_present": [
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "13": 1,
+    "14": 293,
+    "15": 275,
+    "63": 2
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s036": {
+   "in_bytes": 55339486,
+   "out_bytes": 536870912,
+   "out_sha256": "cc2fb0418e85a83045a8166e747fd2e7fac741345d0482981f774dc0fda6cd8a",
+   "ops_present": [
+    7,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "7": 2,
+    "13": 13,
+    "14": 278,
+    "15": 267,
+    "63": 3
+   },
+   "typed_words_by_type": {
+    "2": 192
+   }
+  },
+  "arc01-s037": {
+   "in_bytes": 58058148,
+   "out_bytes": 536870912,
+   "out_sha256": "2a807e0120e76d66fb63df70e0a1f7a227dbe41b1770c0de3411071d5be36add",
+   "ops_present": [
+    0,
+    1,
+    7,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 1,
+    "1": 1,
+    "7": 2,
+    "12": 2,
+    "13": 29,
+    "14": 283,
+    "15": 268,
+    "63": 35
+   },
+   "typed_words_by_type": {
+    "0": 2,
+    "2": 432,
+    "5": 101
+   }
+  },
+  "arc01-s038": {
+   "in_bytes": 59908294,
+   "out_bytes": 536870912,
+   "out_sha256": "871936917ca0e920d4bb84fb51d9a339990e5691e07f59099fc95df6ee7a171e",
+   "ops_present": [
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "13": 1,
+    "14": 295,
+    "15": 261,
+    "63": 3
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s040": {
+   "in_bytes": 58193407,
+   "out_bytes": 536870912,
+   "out_sha256": "f44b3a67a7339eca810d49a7892cefe4e709b65caca9de4b4472b0d0773cfc36",
+   "ops_present": [
+    5,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "5": 1,
+    "12": 1,
+    "13": 1,
+    "14": 295,
+    "15": 291,
+    "63": 5
+   },
+   "typed_words_by_type": {
+    "2": 1006,
+    "3": 1005
+   }
+  },
+  "arc01-s044": {
+   "in_bytes": 55263706,
+   "out_bytes": 536870912,
+   "out_sha256": "7b9be8cc72b30b49e2b5a56090b6ec7a5ad5c419780e302f3f805724b4acb14e",
+   "ops_present": [
+    7,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "7": 2,
+    "14": 289,
+    "15": 276,
+    "63": 3
+   },
+   "typed_words_by_type": {
+    "0": 1,
+    "2": 121
+   }
+  },
+  "arc01-s048": {
+   "in_bytes": 53701205,
+   "out_bytes": 536870912,
+   "out_sha256": "cffe1c6f730dee1187929aae25e11bf1015704c610d4d51f70a9595731bd4ba3",
+   "ops_present": [
+    13,
+    14,
+    15
+   ],
+   "command_counts_by_op": {
+    "13": 33,
+    "14": 295,
+    "15": 288
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s049": {
+   "in_bytes": 50939504,
+   "out_bytes": 536870912,
+   "out_sha256": "b04166485e9adae44e9123d37f88368822bd8cd29fa742f278bb338ef1aa6516",
+   "ops_present": [
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "12": 1,
+    "13": 2,
+    "14": 444,
+    "15": 450,
+    "63": 25
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s050": {
+   "in_bytes": 41450665,
+   "out_bytes": 536870912,
+   "out_sha256": "f302e6b163a51ed5be3340b2571cce348499e26cfd10622418e26ed24eb17b07",
+   "ops_present": [
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "13": 7,
+    "14": 455,
+    "15": 436,
+    "63": 7
+   },
+   "typed_words_by_type": {}
+  },
+  "arc01-s290": {
+   "in_bytes": 87794721,
+   "out_bytes": 536870912,
+   "out_sha256": "056f5b67288a5ba13a531ced00fcf44214f5dae17760f2577939d2b866b62f5d",
+   "ops_present": [
+    0,
+    2,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 49,
+    "2": 1887,
+    "12": 988,
+    "13": 1738,
+    "14": 318,
+    "15": 399,
+    "63": 89
+   },
+   "typed_words_by_type": {
+    "6": 11208711
+   }
+  },
+  "arc01-s309": {
+   "in_bytes": 21630678,
+   "out_bytes": 536870912,
+   "out_sha256": "cc0f9e4ab308af4af36b7dda2a8378b8b86380d170be734feab710a66e80271d",
+   "ops_present": [
+    0,
+    2,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 17,
+    "2": 656,
+    "6": 1,
+    "7": 2,
+    "12": 266,
+    "13": 1400,
+    "14": 228,
+    "15": 833,
+    "63": 58
+   },
+   "typed_words_by_type": {
+    "0": 2746,
+    "1": 737,
+    "2": 3012,
+    "3": 3387,
+    "4": 633,
+    "6": 2439264
+   }
+  },
+  "arc01-s310": {
+   "in_bytes": 87711271,
+   "out_bytes": 536870912,
+   "out_sha256": "b8d400e052a7f83c38d9f16e9cdcad0e86d1ad16d741a57d67983531e46c56fd",
+   "ops_present": [
+    0,
+    2,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 12,
+    "2": 789,
+    "12": 336,
+    "13": 663,
+    "14": 205,
+    "15": 387,
+    "63": 52
+   },
+   "typed_words_by_type": {
+    "6": 12921121
+   }
+  },
+  "arc01-s314": {
+   "in_bytes": 56667111,
+   "out_bytes": 536870912,
+   "out_sha256": "3a0b860190fea8b8cea30043e55c3833327946bcfd14c73b48bf2dba96955d3b",
+   "ops_present": [
+    0,
+    4,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 1,
+    "4": 12,
+    "13": 657,
+    "14": 209,
+    "15": 659,
+    "63": 39
+   },
+   "typed_words_by_type": {
+    "8": 1
+   }
+  },
+  "arc01-s315": {
+   "in_bytes": 55674967,
+   "out_bytes": 536870912,
+   "out_sha256": "be96c90c0e886f478b46c8769dae3c7701d5e8dbf6aa532e83b9ce474faf5049",
+   "ops_present": [
+    4,
+    7,
+    12,
+    13,
+    14,
+    63
+   ],
+   "command_counts_by_op": {
+    "4": 16,
+    "7": 1,
+    "12": 1,
+    "13": 92,
+    "14": 305,
+    "63": 28
+   },
+   "typed_words_by_type": {
+    "2": 29,
+    "8": 10
+   }
+  },
+  "arc01-s331": {
+   "in_bytes": 100040320,
+   "out_bytes": 536870912,
+   "out_sha256": "a81b1890fef1e4ddcac2ec70e853a939c1a1026fdccf542a8674f6ef69296652",
+   "ops_present": [
+    0,
+    3,
+    4,
+    6,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 902,
+    "3": 8820,
+    "4": 4555,
+    "6": 5,
+    "12": 389,
+    "13": 610,
+    "14": 4,
+    "15": 488,
+    "63": 108
+   },
+   "typed_words_by_type": {
+    "2": 3617,
+    "3": 3617,
+    "4": 3612,
+    "7": 60047632,
+    "8": 3016203
+   }
+  },
+  "arc01-s335": {
+   "in_bytes": 97529630,
+   "out_bytes": 536870912,
+   "out_sha256": "ea7ca6aad522f50b0e9ad9cdcba8514a104694936605552c5c92a5e04a4ad853",
+   "ops_present": [
+    0,
+    3,
+    4,
+    7,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 543,
+    "3": 8288,
+    "4": 4051,
+    "7": 1,
+    "12": 385,
+    "13": 391,
+    "14": 5,
+    "15": 457,
+    "63": 73
+   },
+   "typed_words_by_type": {
+    "0": 506,
+    "1": 506,
+    "2": 505,
+    "3": 504,
+    "7": 60088628,
+    "8": 3138084
+   }
+  },
+  "arc02-first": {
+   "in_bytes": 158151358,
+   "out_bytes": 536870912,
+   "out_sha256": "46a5e48e365ae7777fba6f715009d599e20775b6d971676d31ad7d7b12eebf6e",
+   "ops_present": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 223,
+    "4": 241,
+    "5": 8873,
+    "6": 150,
+    "7": 373,
+    "12": 101,
+    "13": 141,
+    "14": 1170,
+    "15": 449,
+    "63": 229
+   },
+   "typed_words_by_type": {
+    "0": 30154,
+    "1": 22968,
+    "2": 2742491,
+    "3": 4731827,
+    "4": 33124,
+    "8": 260832
+   }
+  },
+  "arc02-s108": {
+   "in_bytes": 254709501,
+   "out_bytes": 536870912,
+   "out_sha256": "7d382f028ea1355e483843f45fca4644348b5a782fced1f504c511e8f47f85dd",
+   "ops_present": [
+    0,
+    5,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 155,
+    "5": 916,
+    "12": 171,
+    "13": 13,
+    "14": 872,
+    "15": 811,
+    "63": 141
+   },
+   "typed_words_by_type": {
+    "2": 6632284,
+    "3": 8953208
+   }
+  },
+  "arc02-s229": {
+   "in_bytes": 231938920,
+   "out_bytes": 536870912,
+   "out_sha256": "426f7efccae231aca6321a10e1febe3da8a8bbed4aa3706d20ac6dcf5c091e3a",
+   "ops_present": [
+    0,
+    6,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 11,
+    "6": 1266,
+    "12": 11,
+    "13": 127,
+    "14": 114,
+    "15": 1292,
+    "63": 247
+   },
+   "typed_words_by_type": {
+    "2": 66219,
+    "3": 23998,
+    "4": 127688
+   }
+  },
+  "arc02-s239": {
+   "in_bytes": 57986280,
+   "out_bytes": 101041852,
+   "out_sha256": "cbde03a7a889830584416a9ec393d18eb44ecff44d40d7654027f3e0777445fa",
+   "ops_present": [
+    0,
+    4,
+    5,
+    7,
+    12,
+    13,
+    14,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 23,
+    "4": 17,
+    "5": 135,
+    "7": 43,
+    "12": 10,
+    "13": 11,
+    "14": 22,
+    "15": 241,
+    "63": 4
+   },
+   "typed_words_by_type": {
+    "0": 11854,
+    "1": 12918,
+    "2": 25970,
+    "3": 219541,
+    "8": 661
+   }
+  },
+  "arc03-first": {
+   "in_bytes": 533488298,
+   "out_bytes": 536870912,
+   "out_sha256": "795d86919394cafd1209fc1ff05a5d158aa554d2b8a47cc6877eec1e36e98d32",
+   "ops_present": [
+    0,
+    6,
+    7,
+    12,
+    15,
+    63
+   ],
+   "command_counts_by_op": {
+    "0": 43,
+    "6": 24,
+    "7": 143,
+    "12": 2,
+    "15": 43,
+    "63": 51904
+   },
+   "typed_words_by_type": {
+    "0": 77422,
+    "1": 76721,
+    "2": 87543,
+    "3": 87605,
+    "4": 10573
+   }
+  }
+ }
+}

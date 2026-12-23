@@ -1,0 +1,8 @@
+*.bin
+*.exe
+*.dll
+*.rpf
+vectors/
+work/
+build/
+__pycache__/

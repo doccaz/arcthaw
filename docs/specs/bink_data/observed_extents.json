@@ -1,0 +1,623 @@
+{
+ "_note": "INFORMATIVE. Observed minimum / maximum byte offset of every logical table over the 93 real streams (decisions counted over the whole corpus). Several ranges overlap (aliasing): the flat table must be used.",
+ "tables": [
+  {
+   "table": "frame_flags",
+   "min_byte_offset": "0x00002000",
+   "max_byte_offset": "0x0000207e",
+   "decisions": 807776
+  },
+  {
+   "table": "slice_offsets",
+   "min_byte_offset": "0x00002080",
+   "max_byte_offset": "0x000020f0",
+   "decisions": 1711391
+  },
+  {
+   "table": "row_flags_first",
+   "min_byte_offset": "0x00002c5c",
+   "max_byte_offset": "0x00002c5c",
+   "decisions": 9573
+  },
+  {
+   "table": "row_flags_data",
+   "min_byte_offset": "0x00002c5e",
+   "max_byte_offset": "0x0000305c",
+   "decisions": 1252825
+  },
+  {
+   "table": "col_flags_first",
+   "min_byte_offset": "0x0000305e",
+   "max_byte_offset": "0x0000305e",
+   "decisions": 11939
+  },
+  {
+   "table": "col_flags_data",
+   "min_byte_offset": "0x00003060",
+   "max_byte_offset": "0x0000345e",
+   "decisions": 3008029
+  },
+  {
+   "table": "qd_intra_zero",
+   "min_byte_offset": "0x00003460",
+   "max_byte_offset": "0x00012f60",
+   "decisions": 4938011
+  },
+  {
+   "table": "qd_intra_sign",
+   "min_byte_offset": "0x00007460",
+   "max_byte_offset": "0x0000b320",
+   "decisions": 3166539
+  },
+  {
+   "table": "qd_intra_class",
+   "min_byte_offset": "0x00008462",
+   "max_byte_offset": "0x00015fbc",
+   "decisions": 9499617
+  },
+  {
+   "table": "qd_intra_mantissa",
+   "min_byte_offset": "0x0000c562",
+   "max_byte_offset": "0x0008a4da",
+   "decisions": 3800708
+  },
+  {
+   "table": "qd_inter_zero",
+   "min_byte_offset": "0x0002c460",
+   "max_byte_offset": "0x0002e754",
+   "decisions": 14054055
+  },
+  {
+   "table": "qd_inter_sign",
+   "min_byte_offset": "0x00030460",
+   "max_byte_offset": "0x00030d08",
+   "decisions": 10454669
+  },
+  {
+   "table": "qd_inter_class",
+   "min_byte_offset": "0x00031462",
+   "max_byte_offset": "0x0003858a",
+   "decisions": 31364007
+  },
+  {
+   "table": "qd_inter_mantissa",
+   "min_byte_offset": "0x00035562",
+   "max_byte_offset": "0x000467ea",
+   "decisions": 9695359
+  },
+  {
+   "table": "intra_luma_count_flag",
+   "min_byte_offset": "0x00e46260",
+   "max_byte_offset": "0x00e5686c",
+   "decisions": 79008176
+  },
+  {
+   "table": "intra_luma_count_class",
+   "min_byte_offset": "0x00e5e262",
+   "max_byte_offset": "0x00e63b4a",
+   "decisions": 40371921
+  },
+  {
+   "table": "intra_luma_count_mantissa",
+   "min_byte_offset": "0x00e662a2",
+   "max_byte_offset": "0x00e665de",
+   "decisions": 14650328
+  },
+  {
+   "table": "intra_luma_dc_zero",
+   "min_byte_offset": "0x00e66864",
+   "max_byte_offset": "0x00e9f85c",
+   "decisions": 79008176
+  },
+  {
+   "table": "intra_luma_dc_sign",
+   "min_byte_offset": "0x00ea7460",
+   "max_byte_offset": "0x00f16960",
+   "decisions": 25517795
+  },
+  {
+   "table": "intra_luma_dc_class",
+   "min_byte_offset": "0x00f268e0",
+   "max_byte_offset": "0x00f348fa",
+   "decisions": 40131671
+  },
+  {
+   "table": "intra_luma_dc_mantissa",
+   "min_byte_offset": "0x00f36ce0",
+   "max_byte_offset": "0x00f4490e",
+   "decisions": 14613876
+  },
+  {
+   "table": "intra_luma_ac_zero",
+   "min_byte_offset": "0x00f46888",
+   "max_byte_offset": "0x00f8605e",
+   "decisions": 38287735
+  },
+  {
+   "table": "intra_luma_ac_sign",
+   "min_byte_offset": "0x00fc6860",
+   "max_byte_offset": "0x012c1064",
+   "decisions": 28603016
+  },
+  {
+   "table": "intra_luma_ac_class",
+   "min_byte_offset": "0x013e6860",
+   "max_byte_offset": "0x01bc2600",
+   "decisions": 70695109
+  },
+  {
+   "table": "intra_luma_ac_mantissa",
+   "min_byte_offset": "0x01bcb862",
+   "max_byte_offset": "0x01bd44ba",
+   "decisions": 5457006
+  },
+  {
+   "table": "intra_chroma_count_flag",
+   "min_byte_offset": "0x01c06c60",
+   "max_byte_offset": "0x01c1706c",
+   "decisions": 39504088
+  },
+  {
+   "table": "intra_chroma_count_class",
+   "min_byte_offset": "0x01c1ec62",
+   "max_byte_offset": "0x01c2359c",
+   "decisions": 12694410
+  },
+  {
+   "table": "intra_chroma_count_mantissa",
+   "min_byte_offset": "0x01c26ca2",
+   "max_byte_offset": "0x01c271de",
+   "decisions": 4491686
+  },
+  {
+   "table": "intra_chroma_dc_zero",
+   "min_byte_offset": "0x01c27264",
+   "max_byte_offset": "0x01c5f264",
+   "decisions": 39504088
+  },
+  {
+   "table": "intra_chroma_dc_sign",
+   "min_byte_offset": "0x01c67e60",
+   "max_byte_offset": "0x01ccb06e",
+   "decisions": 8217526
+  },
+  {
+   "table": "intra_chroma_dc_class",
+   "min_byte_offset": "0x01ce72e0",
+   "max_byte_offset": "0x01cf52f2",
+   "decisions": 12078290
+  },
+  {
+   "table": "intra_chroma_dc_mantissa",
+   "min_byte_offset": "0x01cf76e0",
+   "max_byte_offset": "0x01d052ee",
+   "decisions": 3860764
+  },
+  {
+   "table": "intra_chroma_ac_zero",
+   "min_byte_offset": "0x01d07288",
+   "max_byte_offset": "0x01d66a5e",
+   "decisions": 11679883
+  },
+  {
+   "table": "intra_chroma_ac_sign",
+   "min_byte_offset": "0x01d87260",
+   "max_byte_offset": "0x02081a60",
+   "decisions": 8772186
+  },
+  {
+   "table": "intra_chroma_ac_class",
+   "min_byte_offset": "0x021a7260",
+   "max_byte_offset": "0x0296f000",
+   "decisions": 19352121
+  },
+  {
+   "table": "intra_chroma_ac_mantissa",
+   "min_byte_offset": "0x0298c262",
+   "max_byte_offset": "0x02993de4",
+   "decisions": 1598406
+  },
+  {
+   "table": "intra_alpha_count_flag",
+   "min_byte_offset": "0x00085860",
+   "max_byte_offset": "0x00095e6c",
+   "decisions": 3109632
+  },
+  {
+   "table": "intra_alpha_count_class",
+   "min_byte_offset": "0x0009d862",
+   "max_byte_offset": "0x000a2b4a",
+   "decisions": 3758136
+  },
+  {
+   "table": "intra_alpha_count_mantissa",
+   "min_byte_offset": "0x000a58a2",
+   "max_byte_offset": "0x000a5bde",
+   "decisions": 1523786
+  },
+  {
+   "table": "intra_alpha_dc_zero",
+   "min_byte_offset": "0x000a5e64",
+   "max_byte_offset": "0x000dedb0",
+   "decisions": 3109632
+  },
+  {
+   "table": "intra_alpha_dc_sign",
+   "min_byte_offset": "0x000e6a60",
+   "max_byte_offset": "0x00156036",
+   "decisions": 1166116
+  },
+  {
+   "table": "intra_alpha_dc_class",
+   "min_byte_offset": "0x00165ee0",
+   "max_byte_offset": "0x00173eee",
+   "decisions": 2373330
+  },
+  {
+   "table": "intra_alpha_dc_mantissa",
+   "min_byte_offset": "0x001762e0",
+   "max_byte_offset": "0x00183efe",
+   "decisions": 1207214
+  },
+  {
+   "table": "intra_alpha_ac_zero",
+   "min_byte_offset": "0x00185e88",
+   "max_byte_offset": "0x001c565e",
+   "decisions": 4063861
+  },
+  {
+   "table": "intra_alpha_ac_sign",
+   "min_byte_offset": "0x00205e60",
+   "max_byte_offset": "0x00500660",
+   "decisions": 2889809
+  },
+  {
+   "table": "intra_alpha_ac_class",
+   "min_byte_offset": "0x00625e60",
+   "max_byte_offset": "0x00e01c00",
+   "decisions": 10126479
+  },
+  {
+   "table": "intra_alpha_ac_mantissa",
+   "min_byte_offset": "0x00e0ae62",
+   "max_byte_offset": "0x00e13b1e",
+   "decisions": 1715427
+  },
+  {
+   "table": "inter_luma_count_flag",
+   "min_byte_offset": "0x037a8060",
+   "max_byte_offset": "0x037b365c",
+   "decisions": 224864880
+  },
+  {
+   "table": "inter_luma_count_class",
+   "min_byte_offset": "0x037c0062",
+   "max_byte_offset": "0x037c5b4a",
+   "decisions": 195781776
+  },
+  {
+   "table": "inter_luma_count_mantissa",
+   "min_byte_offset": "0x037c80a2",
+   "max_byte_offset": "0x037c83de",
+   "decisions": 154206920
+  },
+  {
+   "table": "inter_luma_dc_zero",
+   "min_byte_offset": "0x037c8664",
+   "max_byte_offset": "0x0380165c",
+   "decisions": 224864880
+  },
+  {
+   "table": "inter_luma_dc_sign",
+   "min_byte_offset": "0x03809260",
+   "max_byte_offset": "0x03878848",
+   "decisions": 77721943
+  },
+  {
+   "table": "inter_luma_dc_class",
+   "min_byte_offset": "0x038886e0",
+   "max_byte_offset": "0x0389670e",
+   "decisions": 127496799
+  },
+  {
+   "table": "inter_luma_dc_mantissa",
+   "min_byte_offset": "0x03898ae0",
+   "max_byte_offset": "0x038a671e",
+   "decisions": 49774856
+  },
+  {
+   "table": "inter_luma_ac_zero",
+   "min_byte_offset": "0x038a8688",
+   "max_byte_offset": "0x038e7e5e",
+   "decisions": 723211183
+  },
+  {
+   "table": "inter_luma_ac_sign",
+   "min_byte_offset": "0x03928660",
+   "max_byte_offset": "0x03c2365e",
+   "decisions": 331563873
+  },
+  {
+   "table": "inter_luma_ac_class",
+   "min_byte_offset": "0x03d48660",
+   "max_byte_offset": "0x044b8aa0",
+   "decisions": 558017258
+  },
+  {
+   "table": "inter_luma_ac_mantissa",
+   "min_byte_offset": "0x0452d662",
+   "max_byte_offset": "0x045362b8",
+   "decisions": 18493414
+  },
+  {
+   "table": "inter_chroma_count_flag",
+   "min_byte_offset": "0x04568a60",
+   "max_byte_offset": "0x04571c5c",
+   "decisions": 52312456
+  },
+  {
+   "table": "inter_chroma_count_class",
+   "min_byte_offset": "0x04580a62",
+   "max_byte_offset": "0x0458534a",
+   "decisions": 46164636
+  },
+  {
+   "table": "inter_chroma_count_mantissa",
+   "min_byte_offset": "0x04588aa2",
+   "max_byte_offset": "0x04588fde",
+   "decisions": 37981979
+  },
+  {
+   "table": "inter_chroma_dc_zero",
+   "min_byte_offset": "0x04589064",
+   "max_byte_offset": "0x045c007e",
+   "decisions": 52312456
+  },
+  {
+   "table": "inter_chroma_dc_sign",
+   "min_byte_offset": "0x045c9c60",
+   "max_byte_offset": "0x0462ce6c",
+   "decisions": 15528404
+  },
+  {
+   "table": "inter_chroma_dc_class",
+   "min_byte_offset": "0x046490e0",
+   "max_byte_offset": "0x04656e60",
+   "decisions": 21731035
+  },
+  {
+   "table": "inter_chroma_dc_mantissa",
+   "min_byte_offset": "0x046594e0",
+   "max_byte_offset": "0x046670ee",
+   "decisions": 6202631
+  },
+  {
+   "table": "inter_chroma_ac_zero",
+   "min_byte_offset": "0x04669088",
+   "max_byte_offset": "0x046c885c",
+   "decisions": 180593733
+  },
+  {
+   "table": "inter_chroma_ac_sign",
+   "min_byte_offset": "0x046e9060",
+   "max_byte_offset": "0x049e3ff8",
+   "decisions": 74673777
+  },
+  {
+   "table": "inter_chroma_ac_class",
+   "min_byte_offset": "0x04b09060",
+   "max_byte_offset": "0x052754a0",
+   "decisions": 104598152
+  },
+  {
+   "table": "inter_chroma_ac_mantissa",
+   "min_byte_offset": "0x052ee062",
+   "max_byte_offset": "0x052f4b2e",
+   "decisions": 1854965
+  },
+  {
+   "table": "inter_alpha_count_flag",
+   "min_byte_offset": "0x029e7660",
+   "max_byte_offset": "0x029f053c",
+   "decisions": 10191056
+  },
+  {
+   "table": "inter_alpha_count_class",
+   "min_byte_offset": "0x029ff662",
+   "max_byte_offset": "0x02a0314c",
+   "decisions": 5450079
+  },
+  {
+   "table": "inter_alpha_count_mantissa",
+   "min_byte_offset": "0x02a076a2",
+   "max_byte_offset": "0x02a079de",
+   "decisions": 4495514
+  },
+  {
+   "table": "inter_alpha_dc_zero",
+   "min_byte_offset": "0x02a07c64",
+   "max_byte_offset": "0x02a3fc64",
+   "decisions": 10191056
+  },
+  {
+   "table": "inter_alpha_dc_sign",
+   "min_byte_offset": "0x02a48860",
+   "max_byte_offset": "0x02ab7c5c",
+   "decisions": 2711759
+  },
+  {
+   "table": "inter_alpha_dc_class",
+   "min_byte_offset": "0x02ac7ce0",
+   "max_byte_offset": "0x02ad5cf0",
+   "decisions": 4492446
+  },
+  {
+   "table": "inter_alpha_dc_mantissa",
+   "min_byte_offset": "0x02ad80e0",
+   "max_byte_offset": "0x02ae5d0e",
+   "decisions": 1780687
+  },
+  {
+   "table": "inter_alpha_ac_zero",
+   "min_byte_offset": "0x02ae7c88",
+   "max_byte_offset": "0x02b2745e",
+   "decisions": 22335353
+  },
+  {
+   "table": "inter_alpha_ac_sign",
+   "min_byte_offset": "0x02b67c60",
+   "max_byte_offset": "0x02e62860",
+   "decisions": 11214994
+  },
+  {
+   "table": "inter_alpha_ac_class",
+   "min_byte_offset": "0x02f87c60",
+   "max_byte_offset": "0x036e3d80",
+   "decisions": 20386466
+  },
+  {
+   "table": "inter_alpha_ac_mantissa",
+   "min_byte_offset": "0x0376cc62",
+   "max_byte_offset": "0x037747e0",
+   "decisions": 785707
+  },
+  {
+   "table": "mv_x_zero",
+   "min_byte_offset": "0x05309060",
+   "max_byte_offset": "0x0530cf5c",
+   "decisions": 51120419
+  },
+  {
+   "table": "mv_x_sign",
+   "min_byte_offset": "0x05349060",
+   "max_byte_offset": "0x0534915e",
+   "decisions": 27282747
+  },
+  {
+   "table": "mv_x_class",
+   "min_byte_offset": "0x05349162",
+   "max_byte_offset": "0x0534d0da",
+   "decisions": 109130988
+  },
+  {
+   "table": "mv_x_mantissa",
+   "min_byte_offset": "0x05389360",
+   "max_byte_offset": "0x0538a954",
+   "decisions": 51198400
+  },
+  {
+   "table": "mv_y_zero",
+   "min_byte_offset": "0x053a9160",
+   "max_byte_offset": "0x053d8fd0",
+   "decisions": 51120419
+  },
+  {
+   "table": "mv_y_sign",
+   "min_byte_offset": "0x053e9160",
+   "max_byte_offset": "0x053e925e",
+   "decisions": 26959818
+  },
+  {
+   "table": "mv_y_class",
+   "min_byte_offset": "0x053e9262",
+   "max_byte_offset": "0x05419198",
+   "decisions": 107839272
+  },
+  {
+   "table": "mv_y_mantissa",
+   "min_byte_offset": "0x05429460",
+   "max_byte_offset": "0x054407f2",
+   "decisions": 45893918
+  },
+  {
+   "table": "intra_luma_D1",
+   "min_byte_offset": "0x00e16060",
+   "max_byte_offset": "0x00e16212",
+   "decisions": 4938011
+  },
+  {
+   "table": "intra_luma_D2",
+   "min_byte_offset": "0x00e15e60",
+   "max_byte_offset": "0x00e16012",
+   "decisions": 1947169
+  },
+  {
+   "table": "intra_chroma_b1",
+   "min_byte_offset": "0x01bd8ca0",
+   "max_byte_offset": "0x01bf1656",
+   "decisions": 9854708
+  },
+  {
+   "table": "intra_chroma_f",
+   "min_byte_offset": "0x01bd6860",
+   "max_byte_offset": "0x01bd6860",
+   "decisions": 1812784
+  },
+  {
+   "table": "intra_alpha_D1",
+   "min_byte_offset": "0x00055660",
+   "max_byte_offset": "0x00055812",
+   "decisions": 194352
+  },
+  {
+   "table": "intra_alpha_D2",
+   "min_byte_offset": "0x00055460",
+   "max_byte_offset": "0x00055612",
+   "decisions": 107578
+  },
+  {
+   "table": "inter_luma_D1",
+   "min_byte_offset": "0x03777e60",
+   "max_byte_offset": "0x03778012",
+   "decisions": 14054055
+  },
+  {
+   "table": "inter_luma_D2",
+   "min_byte_offset": "0x03777c60",
+   "max_byte_offset": "0x03777e12",
+   "decisions": 11308849
+  },
+  {
+   "table": "inter_chroma_present",
+   "min_byte_offset": "0x029972a0",
+   "max_byte_offset": "0x029975d6",
+   "decisions": 14054055
+  },
+  {
+   "table": "inter_chroma_b1",
+   "min_byte_offset": "0x0453aaa0",
+   "max_byte_offset": "0x04553340",
+   "decisions": 13078114
+  },
+  {
+   "table": "inter_chroma_f",
+   "min_byte_offset": "0x04538660",
+   "max_byte_offset": "0x04538660",
+   "decisions": 7935969
+  },
+  {
+   "table": "inter_alpha_D1",
+   "min_byte_offset": "0x029b7460",
+   "max_byte_offset": "0x029b7612",
+   "decisions": 636941
+  },
+  {
+   "table": "inter_alpha_D2",
+   "min_byte_offset": "0x029b7260",
+   "max_byte_offset": "0x029b7412",
+   "decisions": 313122
+  },
+  {
+   "table": "block_type",
+   "min_byte_offset": "0x00000000",
+   "max_byte_offset": "0x00001ffe",
+   "decisions": 105594664
+  },
+  {
+   "table": "mv_split",
+   "min_byte_offset": "0x052f9064",
+   "max_byte_offset": "0x0530905e",
+   "decisions": 18894773
+  }
+ ]
+}

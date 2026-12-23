@@ -1,0 +1,835 @@
+{
+ "_note": "Logical typed-word model arrays (normative layout is the logical arrays; image_base/index are the byte-image offsets of the original in-memory image, informative, element stride = size of the element kind: C4 16 B (8 lanes), C7 16 B (8 lanes), C8 18 B, C9 32 B (16 lanes), C16 34 B, C32 66 B, P14/P15 2 B). Kinds: C<N> = adaptive N-symbol CDF with uniform initial value, P14 = u16 probability initialised 0x2000, P15 = u16 probability initialised 0x4000.",
+ "set_A_logical": [
+  {
+   "name": "t2.e0.cls0",
+   "element": "C7",
+   "dims": [
+    7,
+    8,
+    8
+   ],
+   "image_base": "0x0",
+   "index": "c*64+bl1*8+bl2",
+   "note": ""
+  },
+  {
+   "name": "t2.e0.pl0",
+   "element": "C8",
+   "dims": [
+    6,
+    8,
+    8
+   ],
+   "image_base": "0x1c00",
+   "index": "(cl-1)*64+j*8+prev",
+   "note": ""
+  },
+  {
+   "name": "t2.e0.cls1",
+   "element": "C7",
+   "dims": [
+    7,
+    7,
+    8,
+    8
+   ],
+   "image_base": "0x3700",
+   "index": "cls0*512+c*64+bl1*8+bl2",
+   "note": "physical layout [7][512], only 448 of each 512 used"
+  },
+  {
+   "name": "t2.e0.pl1",
+   "element": "C8",
+   "dims": [
+    6,
+    8,
+    8
+   ],
+   "image_base": "0x11700",
+   "index": "(cl-1)*64+j*8+prev",
+   "note": ""
+  },
+  {
+   "name": "t2.e1.first0",
+   "element": "C32",
+   "dims": [
+    8,
+    8
+   ],
+   "image_base": "0x13200",
+   "index": "blL*8+blQ",
+   "note": ""
+  },
+  {
+   "name": "t2.e1.glo0",
+   "element": "C8",
+   "dims": [
+    8,
+    32
+   ],
+   "image_base": "0x14280",
+   "index": "gh*32+v1",
+   "note": ""
+  },
+  {
+   "name": "t2.e1.ghi0",
+   "element": "C8",
+   "dims": [
+    32
+   ],
+   "image_base": "0x15480",
+   "index": "v1",
+   "note": ""
+  },
+  {
+   "name": "t2.e1.last0",
+   "element": "C32",
+   "dims": [
+    32,
+    64
+   ],
+   "image_base": "0x156c0",
+   "index": "v1*64+G",
+   "note": ""
+  },
+  {
+   "name": "t2.e1.first1",
+   "element": "C32",
+   "dims": [
+    32
+   ],
+   "image_base": "0x366c0",
+   "index": "L1B",
+   "note": ""
+  },
+  {
+   "name": "t2.e1.glo1",
+   "element": "C8",
+   "dims": [
+    8,
+    32
+   ],
+   "image_base": "0x36f00",
+   "index": "gh*32+v1",
+   "note": ""
+  },
+  {
+   "name": "t2.e1.ghi1",
+   "element": "C8",
+   "dims": [
+    32
+   ],
+   "image_base": "0x38100",
+   "index": "v1",
+   "note": ""
+  },
+  {
+   "name": "t2.e1.last1",
+   "element": "C32",
+   "dims": [
+    32,
+    64
+   ],
+   "image_base": "0x38340",
+   "index": "v1*64+G",
+   "note": ""
+  },
+  {
+   "name": "t2.e2.first0",
+   "element": "C32",
+   "dims": [
+    32,
+    16
+   ],
+   "image_base": "0x59340",
+   "index": "L0R*16+Rq",
+   "note": ""
+  },
+  {
+   "name": "t2.e2.glo0",
+   "element": "C8",
+   "dims": [
+    8,
+    32
+   ],
+   "image_base": "0x61740",
+   "index": "gh*32+v1",
+   "note": ""
+  },
+  {
+   "name": "t2.e2.ghi0",
+   "element": "C8",
+   "dims": [
+    32
+   ],
+   "image_base": "0x62940",
+   "index": "v1",
+   "note": ""
+  },
+  {
+   "name": "t2.e2.last0",
+   "element": "C32",
+   "dims": [
+    32,
+    64
+   ],
+   "image_base": "0x62b80",
+   "index": "v1*64+G",
+   "note": ""
+  },
+  {
+   "name": "t2.e2.first1",
+   "element": "C32",
+   "dims": [
+    32
+   ],
+   "image_base": "0x83b80",
+   "index": "L1R",
+   "note": ""
+  },
+  {
+   "name": "t2.e2.glo1",
+   "element": "C8",
+   "dims": [
+    8,
+    32
+   ],
+   "image_base": "0x843c0",
+   "index": "gh*32+v1",
+   "note": ""
+  },
+  {
+   "name": "t2.e2.ghi1",
+   "element": "C8",
+   "dims": [
+    32
+   ],
+   "image_base": "0x855c0",
+   "index": "v1",
+   "note": ""
+  },
+  {
+   "name": "t2.e2.last1",
+   "element": "C32",
+   "dims": [
+    32,
+    64
+   ],
+   "image_base": "0x85800",
+   "index": "v1*64+G",
+   "note": ""
+  },
+  {
+   "name": "t3",
+   "element": "C4",
+   "dims": [
+    8,
+    2,
+    292
+   ],
+   "image_base": "0xa6800",
+   "index": "(bl*2+mode)*292 + (interior: pr*64+s5*16+s4*4+s1 | edge: 256+ctx*4+sel)",
+   "note": "interior 256 CDFs then edge 36 CDFs per sub-array"
+  },
+  {
+   "name": "t0.e0.cls",
+   "element": "C9",
+   "dims": [
+    9,
+    9
+   ],
+   "image_base": "0xb8c00",
+   "index": "c1*9+c2",
+   "note": ""
+  },
+  {
+   "name": "t0.e0.node",
+   "element": "P14",
+   "dims": [
+    9,
+    8,
+    8,
+    4,
+    4
+   ],
+   "image_base": "0xb9620",
+   "index": "(((c2*8+(cls-1))*8+it)*4+prev)*4+k",
+   "note": ""
+  },
+  {
+   "name": "t0.e1.mlo",
+   "element": "C16",
+   "dims": [
+    16,
+    256
+   ],
+   "image_base": "0xbde20",
+   "index": "h*256+cx",
+   "note": ""
+  },
+  {
+   "name": "t0.e1.mhi",
+   "element": "C16",
+   "dims": [
+    256
+   ],
+   "image_base": "0xdfe20",
+   "index": "cx",
+   "note": ""
+  },
+  {
+   "name": "t0.e1.b",
+   "element": "P15",
+   "dims": [
+    8,
+    2
+   ],
+   "image_base": "0xe2020",
+   "index": "bitlen(sumLA>>2)*2+fL",
+   "note": ""
+  },
+  {
+   "name": "t0.e1.vlo",
+   "element": "C16",
+   "dims": [
+    16,
+    512
+   ],
+   "image_base": "0xe2040",
+   "index": "h1*512+cy",
+   "note": ""
+  },
+  {
+   "name": "t0.e1.vhi",
+   "element": "C16",
+   "dims": [
+    512
+   ],
+   "image_base": "0x126040",
+   "index": "cy",
+   "note": ""
+  },
+  {
+   "name": "t0.e2.b",
+   "element": "P15",
+   "dims": [
+    16,
+    2
+   ],
+   "image_base": "0x12a440",
+   "index": "bl1*2+fL",
+   "note": ""
+  },
+  {
+   "name": "t0.e2.vlo",
+   "element": "C16",
+   "dims": [
+    16,
+    256
+   ],
+   "image_base": "0x12a480",
+   "index": "h1*256+cy",
+   "note": ""
+  },
+  {
+   "name": "t0.e2.vhi",
+   "element": "C16",
+   "dims": [
+    256
+   ],
+   "image_base": "0x14c480",
+   "index": "cy",
+   "note": ""
+  },
+  {
+   "name": "t0.e2.mlo",
+   "element": "C16",
+   "dims": [
+    16,
+    128
+   ],
+   "image_base": "0x14e680",
+   "index": "h*128+cz",
+   "note": ""
+  },
+  {
+   "name": "t0.e2.mhi",
+   "element": "C16",
+   "dims": [
+    128
+   ],
+   "image_base": "0x15f680",
+   "index": "cz",
+   "note": ""
+  },
+  {
+   "name": "t0.e3.o0lo",
+   "element": "C16",
+   "dims": [
+    16,
+    512
+   ],
+   "image_base": "0x160780",
+   "index": "h*512+c0",
+   "note": ""
+  },
+  {
+   "name": "t0.e3.o0hi",
+   "element": "C16",
+   "dims": [
+    512
+   ],
+   "image_base": "0x1a4780",
+   "index": "c0",
+   "note": ""
+  },
+  {
+   "name": "t0.e3.o1lo",
+   "element": "C16",
+   "dims": [
+    16,
+    512
+   ],
+   "image_base": "0x1a8b80",
+   "index": "h1*512+c1",
+   "note": ""
+  },
+  {
+   "name": "t0.e3.o1hi",
+   "element": "C16",
+   "dims": [
+    512
+   ],
+   "image_base": "0x1ecb80",
+   "index": "c1",
+   "note": ""
+  },
+  {
+   "name": "t1",
+   "element": "C8",
+   "dims": [
+    8,
+    4232
+   ],
+   "image_base": "0x1f0f80",
+   "index": "ctxD*4232 + (interior: pr*512+s5*64+s4*8+s1 | edge: 4096+ctx*8+sel)",
+   "note": "interior 4096 CDFs then edge 136 CDFs per sub-array"
+  },
+  {
+   "name": "t4",
+   "element": "C16",
+   "dims": [
+    16,
+    16,
+    16
+   ],
+   "image_base": "0x285c00",
+   "index": "a*256+b*16+c",
+   "note": ""
+  }
+ ],
+ "set_B_logical": {
+  "_note": "types 5..8; channel blocks; image base of type blocks 0, 0x23a38, 0x71ea0, 0xee738; channel stride 0x22030; weights w1,w2,w3 (8 x s16, zero) at +8,+0x18,+0x28; 4096 C16 CDFs from +0x38",
+  "type5": {
+   "channels": 1,
+   "image_base": "0x0"
+  },
+  "type6": {
+   "channels": 2,
+   "image_base": "0x23a38"
+  },
+  "type7": {
+   "channels": 3,
+   "image_base": "0x71ea0"
+  },
+  "type8": {
+   "channels": 4,
+   "image_base": "0xee738"
+  }
+ },
+ "images": {
+  "set_A": {
+   "size": 2784256,
+   "sha256": "c1932d9c77402a0f1c519cdc867e482b26cb4b81c92f1318a225b5efea64e645",
+   "regions": [
+    {
+     "kind": "C7",
+     "offset": "0x0",
+     "count": 448,
+     "unit_bytes": "0x10",
+     "end": "0x1c00"
+    },
+    {
+     "kind": "C8",
+     "offset": "0x1c00",
+     "count": 384,
+     "unit_bytes": "0x12",
+     "end": "0x3700"
+    },
+    {
+     "kind": "C7",
+     "offset": "0x3700",
+     "count": 3584,
+     "unit_bytes": "0x10",
+     "end": "0x11700"
+    },
+    {
+     "kind": "C8",
+     "offset": "0x11700",
+     "count": 384,
+     "unit_bytes": "0x12",
+     "end": "0x13200"
+    },
+    {
+     "kind": "C32",
+     "offset": "0x13200",
+     "count": 64,
+     "unit_bytes": "0x42",
+     "end": "0x14280"
+    },
+    {
+     "kind": "C8",
+     "offset": "0x14280",
+     "count": 288,
+     "unit_bytes": "0x12",
+     "end": "0x156c0"
+    },
+    {
+     "kind": "C32",
+     "offset": "0x156c0",
+     "count": 2080,
+     "unit_bytes": "0x42",
+     "end": "0x36f00"
+    },
+    {
+     "kind": "C8",
+     "offset": "0x36f00",
+     "count": 288,
+     "unit_bytes": "0x12",
+     "end": "0x38340"
+    },
+    {
+     "kind": "C32",
+     "offset": "0x38340",
+     "count": 2560,
+     "unit_bytes": "0x42",
+     "end": "0x61740"
+    },
+    {
+     "kind": "C8",
+     "offset": "0x61740",
+     "count": 288,
+     "unit_bytes": "0x12",
+     "end": "0x62b80"
+    },
+    {
+     "kind": "C32",
+     "offset": "0x62b80",
+     "count": 2080,
+     "unit_bytes": "0x42",
+     "end": "0x843c0"
+    },
+    {
+     "kind": "C8",
+     "offset": "0x843c0",
+     "count": 288,
+     "unit_bytes": "0x12",
+     "end": "0x85800"
+    },
+    {
+     "kind": "C32",
+     "offset": "0x85800",
+     "count": 2048,
+     "unit_bytes": "0x42",
+     "end": "0xa6800"
+    },
+    {
+     "kind": "C4",
+     "offset": "0xa6800",
+     "count": 4672,
+     "unit_bytes": "0x10",
+     "end": "0xb8c00"
+    },
+    {
+     "kind": "C9",
+     "offset": "0xb8c00",
+     "count": 81,
+     "unit_bytes": "0x20",
+     "end": "0xb9620"
+    },
+    {
+     "kind": "P14",
+     "offset": "0xb9620",
+     "count": 9216,
+     "unit_bytes": "0x2",
+     "end": "0xbde20"
+    },
+    {
+     "kind": "C16",
+     "offset": "0xbde20",
+     "count": 4352,
+     "unit_bytes": "0x22",
+     "end": "0xe2020"
+    },
+    {
+     "kind": "P15",
+     "offset": "0xe2020",
+     "count": 16,
+     "unit_bytes": "0x2",
+     "end": "0xe2040"
+    },
+    {
+     "kind": "C16",
+     "offset": "0xe2040",
+     "count": 8704,
+     "unit_bytes": "0x22",
+     "end": "0x12a440"
+    },
+    {
+     "kind": "P15",
+     "offset": "0x12a440",
+     "count": 32,
+     "unit_bytes": "0x2",
+     "end": "0x12a480"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x12a480",
+     "count": 23936,
+     "unit_bytes": "0x22",
+     "end": "0x1f0f80"
+    },
+    {
+     "kind": "C8",
+     "offset": "0x1f0f80",
+     "count": 33856,
+     "unit_bytes": "0x12",
+     "end": "0x285c00"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x285c00",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0x2a7c00"
+    }
+   ]
+  },
+  "set_B": {
+   "size": 2127872,
+   "sha256": "43611c88125a8a68082bc38ba53624e1f1b0e308c7c447555fa7922422fbcaa2",
+   "regions": [
+    {
+     "kind": "Z",
+     "offset": "0x0",
+     "count": 28,
+     "unit_bytes": "0x2",
+     "end": "0x38"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x38",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0x22038"
+    },
+    {
+     "kind": "C9",
+     "offset": "0x22038",
+     "count": 144,
+     "unit_bytes": "0x20",
+     "end": "0x23238"
+    },
+    {
+     "kind": "W8000",
+     "offset": "0x23238",
+     "count": 1024,
+     "unit_bytes": "0x2",
+     "end": "0x23a38"
+    },
+    {
+     "kind": "Z",
+     "offset": "0x23a38",
+     "count": 28,
+     "unit_bytes": "0x2",
+     "end": "0x23a70"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x23a70",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0x45a70"
+    },
+    {
+     "kind": "Z",
+     "offset": "0x45a70",
+     "count": 24,
+     "unit_bytes": "0x2",
+     "end": "0x45aa0"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x45aa0",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0x67aa0"
+    },
+    {
+     "kind": "C9",
+     "offset": "0x67aa0",
+     "count": 288,
+     "unit_bytes": "0x20",
+     "end": "0x69ea0"
+    },
+    {
+     "kind": "W8000",
+     "offset": "0x69ea0",
+     "count": 16384,
+     "unit_bytes": "0x2",
+     "end": "0x71ea0"
+    },
+    {
+     "kind": "Z",
+     "offset": "0x71ea0",
+     "count": 28,
+     "unit_bytes": "0x2",
+     "end": "0x71ed8"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x71ed8",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0x93ed8"
+    },
+    {
+     "kind": "Z",
+     "offset": "0x93ed8",
+     "count": 24,
+     "unit_bytes": "0x2",
+     "end": "0x93f08"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x93f08",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0xb5f08"
+    },
+    {
+     "kind": "Z",
+     "offset": "0xb5f08",
+     "count": 24,
+     "unit_bytes": "0x2",
+     "end": "0xb5f38"
+    },
+    {
+     "kind": "C16",
+     "offset": "0xb5f38",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0xd7f38"
+    },
+    {
+     "kind": "C9",
+     "offset": "0xd7f38",
+     "count": 576,
+     "unit_bytes": "0x20",
+     "end": "0xdc738"
+    },
+    {
+     "kind": "C8",
+     "offset": "0xdc738",
+     "count": 4096,
+     "unit_bytes": "0x12",
+     "end": "0xee738"
+    },
+    {
+     "kind": "Z",
+     "offset": "0xee738",
+     "count": 28,
+     "unit_bytes": "0x2",
+     "end": "0xee770"
+    },
+    {
+     "kind": "C16",
+     "offset": "0xee770",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0x110770"
+    },
+    {
+     "kind": "Z",
+     "offset": "0x110770",
+     "count": 24,
+     "unit_bytes": "0x2",
+     "end": "0x1107a0"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x1107a0",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0x1327a0"
+    },
+    {
+     "kind": "Z",
+     "offset": "0x1327a0",
+     "count": 24,
+     "unit_bytes": "0x2",
+     "end": "0x1327d0"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x1327d0",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0x1547d0"
+    },
+    {
+     "kind": "Z",
+     "offset": "0x1547d0",
+     "count": 24,
+     "unit_bytes": "0x2",
+     "end": "0x154800"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x154800",
+     "count": 4096,
+     "unit_bytes": "0x22",
+     "end": "0x176800"
+    },
+    {
+     "kind": "C9",
+     "offset": "0x176800",
+     "count": 1152,
+     "unit_bytes": "0x20",
+     "end": "0x17f800"
+    },
+    {
+     "kind": "C16",
+     "offset": "0x17f800",
+     "count": 16384,
+     "unit_bytes": "0x22",
+     "end": "0x207800"
+    }
+   ],
+   "_note": "set B contains regions (kinds C9, C8, W8000) that no supported operation ever reads; they are listed only so that the checksum can be reproduced. The weights/headers are Z (zero) regions. Overlap note: a channel block's 8-byte header overlaps the last 8 bytes of the previous channel's last CDF (never accessed through the header)."
+  },
+  "region_kinds": {
+   "C4": "8 u16: 0,8192,16384,24576,32768,0,0,0",
+   "C7": "8 u16: floor(32768*i/7), i=0..7",
+   "C8": "9 u16: 4096*i, i=0..8",
+   "C9": "16 u16: floor(32768*i/9) i=0..9 then six zeros",
+   "C16": "17 u16: 2048*i, i=0..16",
+   "C32": "33 u16: 1024*i, i=0..32",
+   "P14": "u16 0x2000",
+   "P15": "u16 0x4000",
+   "Z": "u16 0",
+   "W8000": "u16 0x8000"
+  }
+ }
+}
