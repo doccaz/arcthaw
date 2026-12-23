@@ -42,8 +42,12 @@ cp "$ROOT/docs/provenance.md" "$S/docs/"
 cp "$ROOT/third_party/preflate/LICENSE" "$S/licenses/preflate"
 cp "$ROOT/third_party/balrogg/src/opus/parse/COPYING" "$S/licenses/opus-parser"
 cp "$D/COPYING" "$S/licenses/libdeflate"
-shopt -s nullglob
-for d in /usr/share/licenses/{glibc,libz1,libzstd1,libstdc++6,libgcc_s1}*; do cp -r "$d" "$S/licenses/"; done
+# libstdc++ and libgcc: GPL-3.0 (LICENSE, above) with the runtime library exception
+cp "$ROOT/third_party/gcc-runtime/COPYING.RUNTIME" "$S/licenses/gcc-runtime-exception"
+for p in glibc libz1 libzstd1; do   # the distribution's licence texts for the other static libraries; none may be missing
+  [ -d "/usr/share/licenses/$p" ] || { echo "licence texts of $p not found in /usr/share/licenses" >&2; exit 1; }
+  cp -r "/usr/share/licenses/$p" "$S/licenses/"
+done
 
 if readelf -l "$S/arcthaw" | grep -q INTERP; then echo "the binary is not static" >&2; exit 1; fi
 [ "$("$S/arcthaw" --version)" = "arcthaw $VERSION" ] || { echo "version check failed" >&2; exit 1; }
