@@ -188,6 +188,8 @@ int decode_archive(const DecodeOptions& o) {
 
     Wine w{o.work, o.repo, o.work + "/scratch/run-" + std::to_string(::getpid())};
     fs::create_directories(w.scratch);
+    fs::create_directories(o.work + "/tmp");     // stage logs
+    fs::create_directories(o.work + "/tools");   // working directory of every stage (empty unless bootstrap filled it)
     struct ScratchCleanup { std::string d; ~ScratchCleanup() { std::error_code ec; fs::remove_all(d, ec); } } scratch_cleanup{w.scratch};
     std::vector<std::string> stages(chain.rbegin(), chain.rend());   // decode order
     bool par_magic = stage_name(stages[0]) == "magic2";
