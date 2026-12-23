@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
-project(arcthaw C CXX)
+project(arcthaw VERSION 0.1.0
+        DESCRIPTION "Native Linux extractor for a family of FreeArc-based archives" LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 if(NOT CMAKE_BUILD_TYPE)
@@ -48,6 +49,7 @@ target_compile_options(preflate PUBLIC -include ${CMAKE_SOURCE_DIR}/third_party/
 target_compile_options(preflate PRIVATE -w)
 target_link_libraries(preflate Threads::Threads)
 
+target_compile_definitions(arcthaw PRIVATE ARCTHAW_VERSION="${PROJECT_VERSION}")
 target_link_libraries(arcthaw Threads::Threads preflate ZLIB::ZLIB ${DEFLATE_LIB} ${ZSTD_LIB})
 target_include_directories(arcthaw PRIVATE ${DEFLATE_INC} ${ZSTD_INC})
 add_executable(delta_test tests/delta_test.cpp src/codecs/delta.cpp)

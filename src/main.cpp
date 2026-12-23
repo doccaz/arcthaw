@@ -37,11 +37,12 @@ static int usage() {
     std::fprintf(stderr,
         "usage: arcthaw list <archive>    list data blocks (codec chains) and files with CRCs\n"
         "       arcthaw decode <archive> <outdir> [-j N] [--window N] [--max-segments N] [--block I]\n"
-        "                  run the codec chain (Wine) and verify CRCs; env ARCTHAW_WORK/ARCTHAW_ROOT locate the work dir and repo\n"
+        "                  run the codec chain and verify CRCs; env ARCTHAW_WORK/ARCTHAW_ROOT locate the work dir and repo\n"
         "       arcthaw install <dir with the archives> <outdir> [-j N] [--force] [--with-tools]\n"
-        "                  decode arc-01..05 into one game tree (skips archives already complete unless --force; arc-06 holds only codec tools)\n"
+        "                  decode every archive into one tree (skips complete ones unless --force; the tools archive needs --with-tools)\n"
         "       arcthaw verify <archive> <dir>   re-check size + CRC of an extracted tree\n"
-        "       arcthaw scan <archive>    list the magic2 block chain of the first data block (arc-01..03)\n");
+        "       arcthaw scan <archive>    list the magic2 block chain of the first data block (arc-01..03)\n"
+        "       arcthaw --version\n");
     return 2;
 }
 
@@ -211,6 +212,7 @@ static int cmd_filter(const char* which, const char* arg) {
 }
 
 int main(int argc, char** argv) try {
+    if (argc == 2 && !std::strcmp(argv[1], "--version")) { std::printf("arcthaw %s\n", ARCTHAW_VERSION); return 0; }
     std::signal(SIGPIPE, SIG_IGN);   // a dying child must surface as a write error, not kill us silently
     if (argc >= 3 && !std::strcmp(argv[1], "crc")) return cmd_crc(argv[2], argc > 3 ? uint32_t(std::strtoul(argv[3], nullptr, 0)) : 0x0895171Bu);
     if (argc >= 3 && !std::strcmp(argv[1], "filter")) return cmd_filter(argv[2], argc > 3 ? argv[3] : "");
